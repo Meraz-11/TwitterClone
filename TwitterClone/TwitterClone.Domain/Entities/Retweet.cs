@@ -8,10 +8,10 @@ namespace TwitterClone.Domain.Entities
 {
     public class Retweet
     {
-        public Guid _id;
-        public Guid _userId;
-        public Guid _tweetId;
-        public DateTime _createdAt;
+        private Guid _id;
+        private Guid _userId;
+        private Guid _tweetId;
+        private DateTime _createdAt;
 
         public Retweet()
         {

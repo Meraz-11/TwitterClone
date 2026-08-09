@@ -15,7 +15,7 @@ namespace TwitterClone.Domain.Entities
 
         public User()
         {
-            _id = Guid.NewGuid();  // for set the value of _id, when i create a obj the id will be set automatically 
+            _id = Guid.NewGuid();  
         }
 
         public Guid ID
@@ -31,7 +31,7 @@ namespace TwitterClone.Domain.Entities
 
         public string Lastname
         {
-            get; set;              // Exactly same work done like Firstname. If we dont manupulate the value of the feild then. 
+            get; set;              
         }
 
         public string Email
