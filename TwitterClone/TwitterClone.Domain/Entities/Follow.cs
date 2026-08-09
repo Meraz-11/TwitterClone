@@ -19,6 +19,10 @@ namespace TwitterClone.Domain.Entities
             _followingId = Guid.NewGuid();
             _createdAt = DateTime.Now;
         }
+        public Guid Id
+        {
+            get { return _id; }
+        }
 
         public Guid FollowerId
         {
